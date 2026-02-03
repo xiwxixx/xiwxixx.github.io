@@ -1,0 +1,99 @@
+body {margin: 0; padding: 0;  background-image: linear-gradient(to bottom,rgb(26, 83, 114),rgb(52, 141, 170));
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+color: #fcf9f9;}
+
+.title{
+    text-align: center;
+    font-family: "Titan One", sans-serif;
+    text-shadow: 2px 4px 0px #0a1a1d;
+    letter-spacing: 1PX;
+}
+.intro{margin-left:auto;
+    margin-right:auto;
+   width: 60%;
+   border: none black 2px;
+   border-radius: 20px;
+   padding: 10%;
+     
+    
+    animation: introShadow 3s infinite;
+    font-family:"Titan One", sans-serif;
+    
+    text-align: center;
+    
+    background-color: rgba(33, 119, 148, 0.3);
+    
+    
+}
+
+
+
+.i{
+   
+    border-radius: 50%;
+    width: 20%;
+    height: 30%;
+}
+.links a {
+    text-decoration: none;
+    color: rgb(7, 57, 72);
+    font-family: "Titan One", sans-serif;
+    font-size: 20px;
+    padding: 5%;
+   
+}
+@keyframes introShadow {
+    0% { box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); }
+    50% { box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.6); }
+    75% { box-shadow: 3px 3px 7px rgba(15, 112, 134, 0.518); }
+    100% { box-shadow: 2px 2px 5px rgba(5, 85, 112, 0.922); }
+}
+
+.about
+{
+    height: 60%;
+    text-shadow: 2px 2px 0 #000000;
+}
+.W{
+    
+    font-family: "Titan One", sans-serif;
+    text-shadow: 2px 4px 0px #0a1a1d;
+    letter-spacing: 1PX;
+}
+.links a :hover {
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+@media (max-width: 600px) {
+    .intro {
+        width: 60%;
+        padding: 5%;
+    }
+    .i {
+        width: 40%;
+        height: 40%;
+    }
+    .links a {
+        font-size: 16px;
+        padding: 3%;
+    }
+
+}
+@media (max-width: 400px) {
+    .intro {
+        width: 60%;
+        padding: 2%;
+    }
+    .i {
+        width: 60%;
+        height: 60%;
+    }
+    .links a {
+        font-size: 14px;
+        padding: 2%;
+    }
+
+}
